@@ -5,9 +5,10 @@ import PageTransition from "@/components/PageTransition";
 export const metadata = { title: "Take Our Quiz | The Center for Child and Family Psychiatry, PC", description: "Explore our brief mental health screening quizzes." };
 
 export default function TakeOurQuizPage() {
- return (
+ return (<>
+ <PageTransition />
  <main className={styles.page}>
-  <PageTransition />
+  
   <div className={styles.blob} aria-hidden="true" />
   <div className={styles.inner}>
    <span className={styles.eyebrow}>Concerned you or your loved one may have a condition?</span>
@@ -53,5 +54,6 @@ export default function TakeOurQuizPage() {
    <p className={styles.note}>Each quiz takes about two minutes. The autism quiz is designed for children; the others can be taken for yourself or for a child in your life.</p>
   </div>
  </main>
+ </>
  );
 }
