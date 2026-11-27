@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import { officeHtml } from "./content";
 import "./office.css";
+import PageTransition from "@/components/PageTransition";
 
 export default function OurOfficeDesignPage() {
   const root = useRef(null);
@@ -65,5 +66,5 @@ export default function OurOfficeDesignPage() {
     show(0);
     return () => { cleanups.forEach(fn => fn()); document.body.style.overflow = ""; };
   }, []);
-  return <div ref={root} className="officePage" dangerouslySetInnerHTML={{ __html: officeHtml }} />;
+  return <><div ref={root} className="officePage" dangerouslySetInnerHTML={{ __html: officeHtml }} /><PageTransition /></>;
 }

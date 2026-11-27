@@ -1,3 +1,4 @@
+import PageTransition from "@/components/PageTransition";
 import styles from "./page.module.css";
 
 export const metadata = { title: "Book Now | The Center for Child and Family Psychiatry, PC" };
@@ -5,6 +6,7 @@ export const metadata = { title: "Book Now | The Center for Child and Family Psy
 export default function BookNowPage() {
   return (
     <main className={styles.page}>
+      <PageTransition />
       {/* Your shared site header and footer are supplied by layout.js. */}
       <section className={styles.hero} aria-labelledby="book-heading">
         <img src="/book-now/reception.jpg" alt="Our receptionist answering the phone at the front desk" />

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import styles from "./page.module.css";
+import PageTransition from "@/components/PageTransition";
 
 const CONFIG = {
   title: "ADHD",
@@ -311,6 +312,7 @@ export default function AnxietyQuizPage() {
 
   return (
     <main>
+      <PageTransition />
       <div className={styles.quizHero}>
         <span className={styles.eyebrow}>
           Screening quiz

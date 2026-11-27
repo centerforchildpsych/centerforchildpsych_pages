@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import styles from "./page.module.css";
+import PageTransition from "@/components/PageTransition";
 
 const CONFIG = {
   title: "Anxiety",
@@ -336,6 +337,7 @@ function QuizQuestion({
 
   return (
     <>
+    <PageTransition />
       <div className={styles.quizProgress}>
         <div
           className={styles.quizProgressBar}

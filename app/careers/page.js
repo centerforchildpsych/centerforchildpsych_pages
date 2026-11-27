@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import styles from "./page.module.css";
+import PageTransition from "@/components/PageTransition";
 
 const cx = (...classes) => classes.filter(Boolean).map((name) => styles[name]).join(" ");
 
@@ -10,6 +11,7 @@ export default function CareersPage() {
 
   return (
     <div className={cx("page")}>
+      <PageTransition />
 
 <div className={cx("careers-hero")}>
 <span className={cx("eyebrow")}>Join Our Team</span>
