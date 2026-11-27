@@ -5,7 +5,7 @@
   position: fixed;
   inset: 0;
   background-color: var(--cream);
-  z-index: 2000;
+  z-index: 9000;
 
   opacity: 1;
   transition: opacity .7s ease;

@@ -346,7 +346,7 @@ export default function DepressionQuizPage() {
         <div className={styles.backLinkWrap}>
           <a
             className={styles.quizBackLink}
-            href="/"
+            href="/take-our-quiz"
           >
             &larr; Back to all quizzes
           </a>

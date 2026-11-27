@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import styles from "./page.module.css";
+import PageTransition from "@/components/PageTransition";
 
 export default function Home() {
   const rootRef = useRef(null);
@@ -45,6 +46,7 @@ export default function Home() {
     return () => { if(slideTimer) clearInterval(slideTimer); if(reviewTimer) clearInterval(reviewTimer); root.removeEventListener("click",click); track?.removeEventListener("scroll",updateArrows); window.removeEventListener("resize",updateArrows); };
   }, []);
   return <main ref={rootRef} className={styles.homePage}>
+    <PageTransition />
 <section className="hero">
 <div className="hero-blob"></div>
 <div className="hero-banner-wrap">
