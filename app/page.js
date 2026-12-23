@@ -345,7 +345,7 @@ export default function Home() {
 <div className="tms-photo side-photo"><img src="/home-assets/home-image-29.jpg" alt="A patient smiling while receiving NeuroStar TMS treatment from a clinician" /></div>
 <p className="tms-question">{"Do you want to treat your depression without the side effects of medication? Has medication not worked for you in the past? TMS may be the right choice for you."}</p>
 <p className="tms-body">{"NeuroStar® Transcranial Magnetic Stimulation (TMS) is an FDA-cleared, non-invasive treatment for depression. Using targeted magnetic pulses, TMS stimulates underactive areas of the brain associated with mood, helping restore healthy brain activity without medication or surgery. Many patients experience significant improvement with little to no downtime, making it an effective option when antidepressants haven't provided the relief they need."}</p>
-<a className="btn btn-outline btn-yellow" href="https://centerforchildpsych.com/?page_id=327">{"Learn More About TMS"}</a>
+<a className="btn btn-outline btn-yellow" href="/services/tms">{"Learn More About TMS"}</a>
 </div>
 </div>
 <div className="tms-gap"></div>
